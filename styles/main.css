@@ -1,0 +1,21 @@
+@layer item-importer-5e {
+  .item-importer-5e .form-group {
+    margin-bottom: 0.75rem;
+  }
+
+  .item-importer-5e textarea {
+    width: 100%;
+    min-height: 220px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 12px;
+    resize: vertical;
+  }
+
+  .item-importer-5e .buttons {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: flex-end;
+  }
+}
+
+
