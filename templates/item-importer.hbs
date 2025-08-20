@@ -1,0 +1,18 @@
+<form class="item-importer-form">
+  <section class="form-group">
+    <label for="raw">Raw Item JSON</label>
+    <textarea name="raw" placeholder='{"name":"Shortsword","type":"weapon","system":{}}'></textarea>
+  </section>
+
+  <div class="buttons">
+    <button type="button" data-action="loadExample">
+      <i class="fa-solid fa-circle-question"></i> Load Example
+    </button>
+    <button type="button" class="import-world" data-action="importToWorld">
+      <i class="fa-solid fa-globe"></i> Create World Item
+    </button>
+    <button type="button" class="import-actor" data-action="importToActor">
+      <i class="fa-solid fa-user"></i> Create on Selected Actor
+    </button>
+  </div>
+</form>

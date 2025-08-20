@@ -1,0 +1,33 @@
+{
+  "id": "item-importer-5e",
+  "title": "Item Importer for D&D 5e",
+  "description": "Paste raw JSON for an item, parse it, and create it as a world item or on the selected actor.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.347",
+    "maximum": "13"
+  },
+  "authors": [
+    {
+      "name": "CapnSkippy22"
+    }
+  ],
+  "url": "https://github.com/CapnSkippy22/item-importer-5e",
+  "bugs": "https://github.com/CapnSkippy22/item-importer-5e/issues",
+  "license": "MIT",
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/main.css"
+  ],
+  "templates": [
+    "templates/item-importer.hbs"
+  ],
+  "flags": {
+    "item-importer-5e": {
+      "schema": 1
+    }
+  }
+}
